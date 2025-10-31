@@ -1,0 +1,45 @@
+
+const CredentialsUser = ({ title }) => {
+
+    // Estilos personalizados
+    // Obs: Trantando o css como se fosse um objeto javaScript. A diferença é em na propriedades
+    //      com nome composto, devemos utilizar o camel Case e separar cada um delas utilizando "vírgula"
+    const customStyles = {
+        display: "flex",
+        justifyContent: "space-between",
+        alignItems: "center",
+        backgroundColor: "#fafdf4",
+        padding: "5px",
+        marginBotton: "15px",
+        marginTop: "15px",
+        width: "100%",
+        borderRadius: "8px",
+        boxShadow: "0px 2px 4px rgba(0,0,0,0.1)",
+        color: "#721c24",
+        fontSize: "14px"
+    }
+
+    const pageInfo = {
+        backgroundColor: "#fafdf4",
+        color: "f7999f",
+        fontWeight: "bold",
+        padding: "10px"
+    }
+
+    const userInfo = {
+        backgroundColor: "#fafdf4",
+        color: "#f7999f",
+        padding: "10px"
+    }
+
+    return (
+        <div style={customStyles}>
+               <div style={pageInfo}>{title}</div>
+               <div style={userInfo}>
+                  Usuário: emailuser@email.com | Função: Funcionário 
+               </div>
+        </div>
+    )
+}
+
+export default CredentialsUser;
