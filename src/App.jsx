@@ -8,6 +8,8 @@ import NovoProduto from "./pages/private/Funcionario/NovoProduto";
 import ListarCategoria from "./pages/private/Funcionario/ListarCategoria";
 import NovaCategoria from "./pages/private/Funcionario/NovaCategoria";
 import EditarProduto from "./pages/private/Funcionario/EditarProduto";
+import Login from "./pages/public/Login";
+import Register from "./pages/public/Register";
 
 function App() {
  
@@ -16,9 +18,10 @@ function App() {
       <div className="container">
          <Router>
           <Routes>
-            <Route exact path="/" element={<HomeFuncionario/>} />
+            <Route exact path="/" element={<Login />} />
+            <Route path="/pizzaria/login" element={<Login />} />
+            <Route path="/pizzaria/register" element={<Register />} />
             <Route path="/pizzaria/funcionario/home" element={<HomeFuncionario/>} />
-            
             <Route path="/pizzaria/funcionario/produto" element={<ListarProduto/>} />
             <Route path="/pizzaria/funcionario/produto/novo" element={<NovoProduto/>} />
             <Route path="/pizzaria/funcionario/produto/editar/:id" element={<EditarProduto/>} />
